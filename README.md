@@ -9,7 +9,8 @@
 <p align="center">
   <a href="https://adrianpereztapia.pages.dev">Portfolio</a> ·
   <a href="mailto:adrianpereztapia@gmail.com">Email</a> ·
-  <a href="https://discord.com/users/550754559996330004">Discord</a>
+  <a href="https://discord.com/users/550754559996330004">Discord</a> ·
+  <a href="https://open.spotify.com/user/12126106228?si=d7ce46c886aa4530">Spotify</a>
 </p>
 
 ---
@@ -47,3 +48,5 @@ Most of what you'll find here comes from personal projects, university work, and
 Music has been a big part of my life for as long as I can remember. I've been playing drums since I was 16, and over the years it has become much more than a hobby. It's something I genuinely love and always make time for.
 
 Whether I'm behind a drum kit or just listening to music, it's one of the things that keeps me inspired outside the world of software.
+
+You can find me on [Spotify](https://open.spotify.com/user/12126106228?si=d7ce46c886aa4530).
